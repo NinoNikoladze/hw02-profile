@@ -1,4 +1,4 @@
-// profile.js - my profile car
+// profile.js - my profile card
 
 const firstName = 'Nina';
 const isStudent = true;
